@@ -15,7 +15,7 @@ const zones = [
 ]
 
 const projects = [
-  ['AUTISMART', 'AI / HEALTHCARE', 'FYP-I A+ · FYP-II A- · Deployed & presented', 'https://alishah1029384756.github.io/AliShah1029384756/projects/autismart.html', '#70e8ff'],
+  ['AUTISMART', 'AI / HEALTHCARE', 'Collaborative team project · deployed & presented', 'https://alishah1029384756.github.io/AliShah1029384756/projects/autismart.html', '#70e8ff'],
   ['CLINICOS', 'HEALTHCARE OPERATIONS', 'Clinic workflow and operational systems', 'https://alishah1029384756.github.io/AliShah1029384756/projects/clinicos.html', '#b89cff'],
   ['SCHOOLIEP', 'EDUCATION', 'Structured IEP records and workflows', 'https://alishah1029384756.github.io/AliShah1029384756/projects/schooliep.html', '#9ff08b'],
   ['EDUCORE', 'OPEN LEARNING', '400+ curated technical resources', 'https://alishah1029384756.github.io/educore-open-learning-hub/', '#f4c779'],
