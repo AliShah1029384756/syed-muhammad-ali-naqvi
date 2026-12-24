@@ -6,7 +6,7 @@ export const AUTISMART = {
   subtitle: 'AI-assisted autism assessment and therapy-support platform',
   institution: 'FAST-NUCES, Chiniot-Faisalabad Campus',
   period: '2025–2026',
-  grades: 'FYP-I A+ · FYP-II A-',
+  projectStatus: 'Collaborative team project · deployed & presented',
   contribution: {
     role: 'Full-Stack Development & AI Integration',
     bullets: [
