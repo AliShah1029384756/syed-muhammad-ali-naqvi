@@ -30,7 +30,7 @@ export function AutiSmartPanel({ onClose, stageId, setStageId }: Props) {
         </header>
 
         <p className="as-meta">
-          {AUTISMART.institution} · {AUTISMART.period} · {AUTISMART.grades}
+          {AUTISMART.institution} · {AUTISMART.period} · {AUTISMART.projectStatus}
         </p>
 
         <div className="as-tabs" role="tablist">
